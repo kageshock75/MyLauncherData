@@ -1,0 +1,13 @@
+{
+  "games": [
+    {
+      "id": "game1",
+      "title": "My First Game",
+      "genre": "Adventure",
+      "version": "1.0.0",
+      "size": "500 MB",
+      "image": "https://raw.githubusercontent.com/USERNAME/MyLauncherData/main/images/game1.jpg",
+      "manifest": "https://raw.githubusercontent.com/USERNAME/MyLauncherData/main/manifests/game1.json"
+    }
+  ]
+}
